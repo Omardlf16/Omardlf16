@@ -1,6 +1,7 @@
 # Hey, I'm Omar 👋
 
-I'm an **IT Engineer** based in Calgary, AB 🇨🇦 — originally from Aguascalientes, Mexico 🇲🇽.  
+I'm an **IT Engineer** based in Aguascalientes
+
 I love building things that work: from solid network infrastructures to full-stack web apps.
 
 With 3+ years of hands-on experience, I move comfortably between plugging cables and shipping production code — and I genuinely enjoy both.
@@ -50,9 +51,9 @@ With 3+ years of hands-on experience, I move comfortably between plugging cables
 ## 📫 Let's connect
 
 - 💌 **Email:** omardiazdeleonflores@gmail.com
-- 📞 **Phone:** +1 587-839-3828
+- 📞 **Phone:** +52 449 109 5277
 - 🌐 **Portfolio:** _coming soon_
-- 💼 **LinkedIn:** _add your link here_
+- 💼 **LinkedIn:** www.linkedin.com/in/omar-diaz-de-leon-flores-977576384
 
 ---
 
