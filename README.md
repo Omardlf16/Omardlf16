@@ -11,7 +11,7 @@ With 3+ years of hands-on experience, I move comfortably between plugging cables
 ## 🛠️ What I work with
 
 **Frontend & Mobile**
-`Angular` `PrimeNG` `Ionic` `JavaScript` `TypeScript`
+`Angular` `PrimeNG` `Ionic` `JavaScript` `TypeScript` `React`
 
 **Backend & APIs**
 `Node.js` `REST APIs` `Java` `Kafka` `Python`
@@ -42,8 +42,8 @@ With 3+ years of hands-on experience, I move comfortably between plugging cables
 
 | Project | Description | Stack |
 |---|---|---|
-| `coming-soon` | — | — |
-| `coming-soon` | — | — |
+| `Aprendiendo React` | `3 Levels of react Junior to Senior` | `Developing` |
+| `Landing page` | `Friend's starup` | `Developing` |
 | `coming-soon` | — | — |
 
 ---
